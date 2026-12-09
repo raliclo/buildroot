@@ -16,3 +16,6 @@
 [submodule "dependencies/git"]
 	path = dependencies/git
 	url = https://github.com/git/git.git
+[submodule "dependencies/ugrep"]
+	path = dependencies/ugrep
+	url = https://github.com/Genivia/ugrep.git
